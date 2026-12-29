@@ -1,0 +1,54 @@
+{
+ "tagline": "nutraĵbazaroj proksime",
+ "singular": "Bazaro",
+ "fields": {
+  "opening_hours": "Horaro",
+  "operator": "Funkciiganto",
+  "covered": "Kovrita",
+  "organic": "Ekologiaj produktoj",
+  "phone": "Telefono",
+  "website": "Retejo",
+  "wheelchair": "Rulseĝa aliro"
+ },
+ "reports": {
+  "ok": "✅ Malfermita",
+  "closed": "🚪 Fermita",
+  "gone": "❌ Ne plu ekzistas"
+ },
+ "landing": {
+  "headline": "Kie estas la bazaro?",
+  "lead": "Bazaroj en Rumanio markitaj en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "🕒",
+    "Horaro",
+    "Kie OpenStreetMap havas horaron, vidu ĉu ĝi devus esti malfermita."
+   ],
+   [
+    "☂️",
+    "Filtriloj",
+    "Kovrita bazaro kaj rulseĝa aliro."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu estas prezoj aŭ vendistoj?",
+    "Ne. La aplikaĵo nur montras, kie estas la bazaro kaj kio estas konata pri ĝi."
+   ],
+   [
+    "Ĉu la listo estas kompleta?",
+    "Ne. Provizoraj aŭ laŭsezonaj bazaroj povas manki."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "only": "nur ekologiaj"
+ },
+ "filters": {
+  "cov": "☂️ Kovrita",
+  "wc": "♿ Alirebla"
+ }
+}

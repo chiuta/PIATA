@@ -1,0 +1,54 @@
+{
+ "tagline": "yakınındaki gıda pazarları",
+ "singular": "Pazar",
+ "fields": {
+  "opening_hours": "Saatler",
+  "operator": "İşletmeci",
+  "covered": "Kapalı pazar",
+  "organic": "Organik ürün",
+  "phone": "Telefon",
+  "website": "Web sitesi",
+  "wheelchair": "Tekerlekli sandalye erişimi"
+ },
+ "reports": {
+  "ok": "✅ Açık",
+  "closed": "🚪 Kapalı",
+  "gone": "❌ Artık yok"
+ },
+ "landing": {
+  "headline": "Pazar nerede?",
+  "lead": "Romanya'da OpenStreetMap'te etiketlenmiş pazarlar, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "🕒",
+    "Saatler",
+    "OpenStreetMap'te saat varsa, açık olup olmaması gerektiğini gör."
+   ],
+   [
+    "☂️",
+    "Filtreler",
+    "Kapalı pazar ve tekerlekli sandalye erişimi."
+   ]
+  ],
+  "faq": [
+   [
+    "Fiyat ya da satıcı bilgisi var mı?",
+    "Hayır. Uygulama yalnızca pazarın yerini ve hakkında bilinenleri gösterir."
+   ],
+   [
+    "Liste tam mı?",
+    "Hayır. Geçici ya da mevsimlik pazarlar eksik olabilir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "only": "yalnızca organik"
+ },
+ "filters": {
+  "cov": "☂️ Kapalı pazar",
+  "wc": "♿ Erişilebilir"
+ }
+}

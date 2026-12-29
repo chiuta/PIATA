@@ -1,0 +1,54 @@
+{
+ "tagline": "tržnice s potravinami ve vašem okolí",
+ "singular": "Tržnice",
+ "fields": {
+  "opening_hours": "Otevírací doba",
+  "operator": "Provozovatel",
+  "covered": "Zastřešení",
+  "organic": "Bio produkty",
+  "phone": "Telefon",
+  "website": "Web",
+  "wheelchair": "Přístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Otevřeno",
+  "closed": "🚪 Zavřeno",
+  "gone": "❌ Už tu není"
+ },
+ "landing": {
+  "headline": "Kde je tržnice?",
+  "lead": "Tržnice v Rumunsku vyznačené v OpenStreetMap a hlášení lidí.",
+  "cards": [
+   [
+    "🕒",
+    "Otevírací doba",
+    "Pokud ji OpenStreetMap má, uvidíte, jestli by mělo být otevřeno."
+   ],
+   [
+    "☂️",
+    "Filtry",
+    "Krytá tržnice a přístup na vozíku."
+   ]
+  ],
+  "faq": [
+   [
+    "Jsou tu ceny nebo prodejci?",
+    "Ne. Aplikace ukazuje jen to, kde tržnice je a co se o ní ví."
+   ],
+   [
+    "Je seznam úplný?",
+    "Ne. Dočasné nebo sezónní trhy mohou chybět."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "only": "jen bio"
+ },
+ "filters": {
+  "cov": "☂️ Zastřešené",
+  "wc": "♿ Bezbariérové"
+ }
+}

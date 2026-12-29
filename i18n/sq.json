@@ -1,0 +1,54 @@
+{
+ "tagline": "tregje ushqimore pranë teje",
+ "singular": "Treg",
+ "fields": {
+  "opening_hours": "Orari",
+  "operator": "Operatori",
+  "covered": "I mbuluar",
+  "organic": "Produkte bio",
+  "phone": "Telefoni",
+  "website": "Faqja web",
+  "wheelchair": "Qasje me karrocë"
+ },
+ "reports": {
+  "ok": "✅ Hapur",
+  "closed": "🚪 Mbyllur",
+  "gone": "❌ S'është më aty"
+ },
+ "landing": {
+  "headline": "Ku është tregu?",
+  "lead": "Tregjet në Rumani të shënuara në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "🕒",
+    "Orari",
+    "Aty ku OpenStreetMap ka orarin, shiko nëse duhet të jetë hapur."
+   ],
+   [
+    "☂️",
+    "Filtra",
+    "Treg i mbuluar dhe qasje me karrocë."
+   ]
+  ],
+  "faq": [
+   [
+    "A ka çmime ose shitës?",
+    "Jo. Aplikacioni tregon vetëm ku është tregu dhe çfarë dihet për të."
+   ],
+   [
+    "A është lista e plotë?",
+    "Jo. Tregjet e përkohshme ose sezonale mund të mungojnë."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "only": "vetëm bio"
+ },
+ "filters": {
+  "cov": "☂️ I mbuluar",
+  "wc": "♿ Me qasje"
+ }
+}

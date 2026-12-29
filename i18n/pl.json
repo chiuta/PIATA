@@ -1,0 +1,54 @@
+{
+ "tagline": "targowiska spożywcze blisko ciebie",
+ "singular": "Targowisko",
+ "fields": {
+  "opening_hours": "Godziny",
+  "operator": "Zarządca",
+  "covered": "Zadaszone",
+  "organic": "Produkty ekologiczne",
+  "phone": "Telefon",
+  "website": "Strona WWW",
+  "wheelchair": "Dostęp dla wózków"
+ },
+ "reports": {
+  "ok": "✅ Otwarte",
+  "closed": "🚪 Zamknięte",
+  "gone": "❌ Już nie istnieje"
+ },
+ "landing": {
+  "headline": "Gdzie jest targ?",
+  "lead": "Targowiska w Rumunii oznaczone w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "🕒",
+    "Godziny",
+    "Jeśli OpenStreetMap ma godziny, sprawdzisz, czy powinno być otwarte."
+   ],
+   [
+    "☂️",
+    "Filtry",
+    "Zadaszone targowisko i dostęp dla wózków."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy są ceny lub sprzedawcy?",
+    "Nie. Aplikacja pokazuje tylko, gdzie jest targowisko i co o nim wiadomo."
+   ],
+   [
+    "Czy lista jest kompletna?",
+    "Nie. Targi obwoźne lub sezonowe mogą nie być uwzględnione."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "only": "tylko ekologiczne"
+ },
+ "filters": {
+  "cov": "☂️ Zadaszone",
+  "wc": "♿ Dostępne"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "trhy s potravinami v okolí",
+ "singular": "Trh",
+ "fields": {
+  "opening_hours": "Otváracie hodiny",
+  "operator": "Správca",
+  "covered": "Zastrešený",
+  "organic": "Bioprodukty",
+  "phone": "Telefón",
+  "website": "Web",
+  "wheelchair": "Prístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Otvorený",
+  "closed": "🚪 Zatvorený",
+  "gone": "❌ Už neexistuje"
+ },
+ "landing": {
+  "headline": "Kde je trh?",
+  "lead": "Trhy v Rumunsku označené v OpenStreetMap, plus hlásenia ľudí.",
+  "cards": [
+   [
+    "🕒",
+    "Otváracie hodiny",
+    "Ak ich OpenStreetMap uvádza, uvidíš, či by mal byť otvorený."
+   ],
+   [
+    "☂️",
+    "Filtre",
+    "Krytý trh a prístup na vozíku."
+   ]
+  ],
+  "faq": [
+   [
+    "Sú tu ceny alebo predajcovia?",
+    "Nie. Aplikácia ukazuje iba, kde trh je a čo sa o ňom vie."
+   ],
+   [
+    "Je zoznam úplný?",
+    "Nie. Príležitostné alebo sezónne trhy môžu chýbať."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "only": "iba bio"
+ },
+ "filters": {
+  "cov": "☂️ Kryté",
+  "wc": "♿ Bezbariérové"
+ }
+}

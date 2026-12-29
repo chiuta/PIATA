@@ -1,0 +1,54 @@
+{
+ "tagline": "tržnice blizu tebe",
+ "singular": "Tržnica",
+ "fields": {
+  "opening_hours": "Radno vrijeme",
+  "operator": "Upravitelj",
+  "covered": "Natkrivena",
+  "organic": "Ekološki proizvodi",
+  "phone": "Telefon",
+  "website": "Web-stranica",
+  "wheelchair": "Pristup kolicima"
+ },
+ "reports": {
+  "ok": "✅ Otvorena",
+  "closed": "🚪 Zatvorena",
+  "gone": "❌ Više je nema"
+ },
+ "landing": {
+  "headline": "Gdje je tržnica?",
+  "lead": "Tržnice u Rumunjskoj označene u OpenStreetMap, uz prijave ljudi.",
+  "cards": [
+   [
+    "🕒",
+    "Radno vrijeme",
+    "Ako ga OpenStreetMap ima, vidiš bi li trebala biti otvorena."
+   ],
+   [
+    "☂️",
+    "Filtri",
+    "Natkrivena tržnica i pristup kolicima."
+   ]
+  ],
+  "faq": [
+   [
+    "Ima li cijena ili prodavača?",
+    "Ne. Aplikacija samo pokazuje gdje je tržnica i što se o njoj zna."
+   ],
+   [
+    "Je li popis potpun?",
+    "Ne. Privremene ili sezonske tržnice mogu nedostajati."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "only": "samo ekološko"
+ },
+ "filters": {
+  "cov": "☂️ Natkrivene",
+  "wc": "♿ Pristupačno"
+ }
+}

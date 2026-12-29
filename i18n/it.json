@@ -1,0 +1,54 @@
+{
+ "tagline": "mercati alimentari vicino a te",
+ "singular": "Mercato",
+ "fields": {
+  "opening_hours": "Orari",
+  "operator": "Gestore",
+  "covered": "Coperto",
+  "organic": "Prodotti biologici",
+  "phone": "Telefono",
+  "website": "Sito web",
+  "wheelchair": "Accesso in carrozzina"
+ },
+ "reports": {
+  "ok": "✅ Aperto",
+  "closed": "🚪 Chiuso",
+  "gone": "❌ Non c’è più"
+ },
+ "landing": {
+  "headline": "Dov’è il mercato?",
+  "lead": "I mercati della Romania indicati in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🕒",
+    "Orari",
+    "Dove OpenStreetMap ha gli orari, vedi se dovrebbe essere aperto."
+   ],
+   [
+    "☂️",
+    "Filtri",
+    "Mercato coperto e accesso in carrozzina."
+   ]
+  ],
+  "faq": [
+   [
+    "Ci sono prezzi o venditori?",
+    "No. L’app mostra solo dov’è il mercato e cosa se ne sa."
+   ],
+   [
+    "L’elenco è completo?",
+    "No. Possono mancare mercati temporanei o stagionali."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "only": "solo biologico"
+ },
+ "filters": {
+  "cov": "☂️ Coperto",
+  "wc": "♿ Accessibile"
+ }
+}

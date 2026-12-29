@@ -1,0 +1,54 @@
+{
+ "tagline": "yanıñdaki azıq bazarları",
+ "singular": "Bazar",
+ "fields": {
+  "opening_hours": "İş saatları",
+  "operator": "İşletici",
+  "covered": "Üstü qapalı",
+  "organic": "Ekologik mahsulatlar",
+  "phone": "Telefon",
+  "website": "Sayt",
+  "wheelchair": "Tegerekli kürsünen irişim"
+ },
+ "reports": {
+  "ok": "✅ Açıq",
+  "closed": "🚪 Qapalı",
+  "gone": "❌ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Bazar qayda?",
+  "lead": "Romaniyada OpenStreetMap'te belgilengen bazarlar ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "🕒",
+    "İş saatları",
+    "OpenStreetMap'te saatlar olsa, açıq olmalımı, kör."
+   ],
+   [
+    "☂️",
+    "Süzgüçler",
+    "Üstü qapalı bazar ve tegerekli kürsünen irişim."
+   ]
+  ],
+  "faq": [
+   [
+    "Fiyatlar yaki satıcılar barmı?",
+    "Yoq. Programma tek bazarnıñ qayda olğanını ve onıñ aqqında ne bilingenini köstere."
+   ],
+   [
+    "Cedvel tolumı?",
+    "Yoq. Vaqtınca yaki mevsimlik bazarlar eksik olmaq mümkün."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "only": "tek ekologik"
+ },
+ "filters": {
+  "cov": "☂️ Üstü qapalı",
+  "wc": "♿ İrişimli"
+ }
+}

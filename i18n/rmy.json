@@ -1,0 +1,54 @@
+{
+ "tagline": "xamasqe forur paśal tute",
+ "singular": "Foro",
+ "fields": {
+  "opening_hours": "Programo",
+  "operator": "Operatori",
+  "covered": "Ućhardo",
+  "organic": "Ekologikane produktur",
+  "phone": "Telefono",
+  "website": "Web-rig",
+  "wheelchair": "Aresipen rotenqe skaminesa"
+ },
+ "reports": {
+  "ok": "✅ Phuterdo",
+  "closed": "🚪 Phandlo",
+  "gone": "❌ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj si o foro?",
+  "lead": "Forur ande Rumùnia markome ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "🕒",
+    "Programo",
+    "Kaj OpenStreetMap si les programo, dikh te trubul te avel phuterdo."
+   ],
+   [
+    "☂️",
+    "Filtrur",
+    "Ućhardo foro thaj aresipen rotenqe skaminesa."
+   ]
+  ],
+  "faq": [
+   [
+    "Si molă vaj bikinitoră?",
+    "Na. I aplikàcia sikavel numa kaj si o foro thaj so ʒanel pes pal leste."
+   ],
+   [
+    "I lìsta si pherdi?",
+    "Na. E forur vremaqe vaj sezonesqe śaj te falin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "only": "numa ekologikane"
+ },
+ "filters": {
+  "cov": "☂️ Ućharde",
+  "wc": "♿ Aresimasqe"
+ }
+}

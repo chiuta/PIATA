@@ -1,0 +1,54 @@
+{
+ "tagline": "fora alimentaria prope te",
+ "singular": "Forum",
+ "fields": {
+  "opening_hours": "Horae",
+  "operator": "Curator",
+  "covered": "Tectum",
+  "organic": "Fructus biologici",
+  "phone": "Telephonum",
+  "website": "Situs interretialis",
+  "wheelchair": "Aditus sellae rotatili"
+ },
+ "reports": {
+  "ok": "✅ Apertum",
+  "closed": "🚪 Clausum",
+  "gone": "❌ Non iam exstat"
+ },
+ "landing": {
+  "headline": "Ubi est forum?",
+  "lead": "Fora Romaniae in OpenStreetMap notata, cum nuntiis hominum.",
+  "cards": [
+   [
+    "🕒",
+    "Horae",
+    "Ubi OpenStreetMap horas habet, vide num apertum esse debeat."
+   ],
+   [
+    "☂️",
+    "Cribra",
+    "Forum tectum et aditus sellae rotatili."
+   ]
+  ],
+  "faq": [
+   [
+    "Suntne pretia aut venditores?",
+    "Minime. Applicatio tantum ostendit ubi forum sit et quid de eo sciatur."
+   ],
+   [
+    "Estne index completus?",
+    "Minime. Fora temporaria aut tempestiva deesse possunt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "only": "tantum biologica"
+ },
+ "filters": {
+  "cov": "☂️ Tectum",
+  "wc": "♿ Pervium"
+ }
+}
