@@ -1,0 +1,295 @@
+{
+  "id": "piata",
+  "name": "PIAȚA",
+  "tagline": "piețe agroalimentare aproape de tine",
+  "singular": "Piață",
+  "icon": "🥕",
+  "color": "#a84300",
+  "data": "https://chiuta.ro/vatra-date/piata/",
+  "tag": "vatra-piata",
+  "version": "0.6.0",
+  "fields": {
+    "opening_hours": "Program",
+    "operator": "Administrator",
+    "covered": "Acoperită",
+    "organic": "Produse ecologice",
+    "phone": "Telefon",
+    "website": "Site",
+    "wheelchair": "Acces cu scaun rulant"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "only": "doar ecologice"
+  },
+  "reports": {
+    "ok": "✅ Deschisă",
+    "closed": "🚪 Închisă",
+    "gone": "❌ Nu mai există"
+  },
+  "bad": [
+    "closed",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "cov",
+      "tag": "covered",
+      "value": "yes",
+      "label": "☂️ Acoperită"
+    },
+    {
+      "id": "wc",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibil"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "food markets near you",
+      "singular": "Market",
+      "fields": {
+        "opening_hours": "Hours",
+        "operator": "Operator",
+        "covered": "Covered",
+        "organic": "Organic produce",
+        "phone": "Phone",
+        "website": "Website",
+        "wheelchair": "Wheelchair access"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "only": "organic only"
+      },
+      "reports": {
+        "ok": "✅ Open",
+        "closed": "🚪 Closed",
+        "gone": "❌ No longer there"
+      },
+      "filters": {
+        "cov": "☂️ Covered",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "piacok a közeledben",
+      "singular": "Piac",
+      "fields": {
+        "opening_hours": "Nyitvatartás",
+        "operator": "Üzemeltető",
+        "covered": "Fedett",
+        "organic": "Bio termékek",
+        "phone": "Telefon",
+        "website": "Weboldal",
+        "wheelchair": "Kerekesszékkel"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "only": "csak bio"
+      },
+      "reports": {
+        "ok": "✅ Nyitva",
+        "closed": "🚪 Zárva",
+        "gone": "❌ Már nincs itt"
+      },
+      "filters": {
+        "cov": "☂️ Fedett",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "Märkte in deiner Nähe",
+      "singular": "Markt",
+      "fields": {
+        "opening_hours": "Öffnungszeiten",
+        "operator": "Betreiber",
+        "covered": "Überdacht",
+        "organic": "Bio-Produkte",
+        "phone": "Telefon",
+        "website": "Webseite",
+        "wheelchair": "Rollstuhlzugang"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "only": "nur Bio"
+      },
+      "reports": {
+        "ok": "✅ Geöffnet",
+        "closed": "🚪 Geschlossen",
+        "gone": "❌ Gibt es nicht mehr"
+      },
+      "filters": {
+        "cov": "☂️ Überdacht",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "marchés près de chez vous",
+      "singular": "Marché",
+      "fields": {
+        "opening_hours": "Horaires",
+        "operator": "Exploitant",
+        "covered": "Couvert",
+        "organic": "Produits bio",
+        "phone": "Téléphone",
+        "website": "Site web",
+        "wheelchair": "Accès fauteuil"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "only": "uniquement bio"
+      },
+      "reports": {
+        "ok": "✅ Ouvert",
+        "closed": "🚪 Fermé",
+        "gone": "❌ N’existe plus"
+      },
+      "filters": {
+        "cov": "☂️ Couvert",
+        "wc": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde e piața?",
+      "lead": "Piețe din România marcate în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "🕒",
+          "Program",
+          "Unde e trecut în OpenStreetMap, vezi dacă ar trebui să fie deschisă."
+        ],
+        [
+          "☂️",
+          "Filtre",
+          "Piață acoperită și acces cu scaun rulant."
+        ]
+      ],
+      "faq": [
+        [
+          "Văd prețuri sau producători?",
+          "Nu. Aplicația arată doar unde e piața și ce se știe despre ea."
+        ],
+        [
+          "Lista e completă?",
+          "Nu. Piețele volante sau sezoniere pot lipsi."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where is the market?",
+      "lead": "Markets in Romania tagged in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "🕒",
+          "Hours",
+          "Where OpenStreetMap has hours, see whether it should be open."
+        ],
+        [
+          "☂️",
+          "Filters",
+          "Covered market and wheelchair access."
+        ]
+      ],
+      "faq": [
+        [
+          "Are there prices or sellers?",
+          "No. The app only shows where the market is and what is known about it."
+        ],
+        [
+          "Is the list complete?",
+          "No. Temporary or seasonal markets may be missing."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol a piac?",
+      "lead": "Romániai piacok az OpenStreetMap szerint, jelentésekkel.",
+      "cards": [
+        [
+          "🕒",
+          "Nyitvatartás",
+          "Ahol meg van adva, látod, nyitva kell-e lennie."
+        ],
+        [
+          "☂️",
+          "Szűrők",
+          "Fedett piac és akadálymentesség."
+        ]
+      ],
+      "faq": [
+        [
+          "Vannak árak vagy árusok?",
+          "Nincsenek. Csak a helyet és az ismert adatokat mutatjuk."
+        ],
+        [
+          "Teljes a lista?",
+          "Nem. Az idényjellegű piacok hiányozhatnak."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo ist der Markt?",
+      "lead": "Märkte in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "🕒",
+          "Öffnungszeiten",
+          "Wo eingetragen, siehst du, ob er offen sein sollte."
+        ],
+        [
+          "☂️",
+          "Filter",
+          "Überdacht und rollstuhlgerecht."
+        ]
+      ],
+      "faq": [
+        [
+          "Gibt es Preise oder Händler?",
+          "Nein. Nur Standort und bekannte Angaben."
+        ],
+        [
+          "Ist die Liste vollständig?",
+          "Nein. Saisonmärkte können fehlen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où est le marché ?",
+      "lead": "Marchés de Roumanie indiqués dans OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "🕒",
+          "Horaires",
+          "Lorsqu’ils sont renseignés, voyez s’il devrait être ouvert."
+        ],
+        [
+          "☂️",
+          "Filtres",
+          "Marché couvert et accès fauteuil."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il les prix ?",
+          "Non. Seulement l’emplacement et les informations connues."
+        ],
+        [
+          "La liste est-elle complète ?",
+          "Non. Des marchés saisonniers peuvent manquer."
+        ]
+      ]
+    }
+  }
+}
