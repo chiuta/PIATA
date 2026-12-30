@@ -1,0 +1,54 @@
+{
+ "tagline": "mercats d'aliments a prop",
+ "singular": "Mercat",
+ "fields": {
+  "opening_hours": "Horari",
+  "operator": "Operador",
+  "covered": "Cobert",
+  "organic": "Productes ecològics",
+  "phone": "Telèfon",
+  "website": "Lloc web",
+  "wheelchair": "Accés amb cadira de rodes"
+ },
+ "reports": {
+  "ok": "✅ Oberta",
+  "closed": "🚪 Tancat",
+  "gone": "❌ Ja no hi és"
+ },
+ "landing": {
+  "headline": "On és el mercat?",
+  "lead": "Mercats de Romania tal com estan marcats a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "🕒",
+    "Horari",
+    "Si OpenStreetMap té l'horari, mireu si hauria d'estar obert."
+   ],
+   [
+    "☂️",
+    "Filtres",
+    "Mercats coberts i accés amb cadira de rodes."
+   ]
+  ],
+  "faq": [
+   [
+    "Hi ha preus o venedors?",
+    "No. L'aplicació només indica on és el mercat i el que se'n sap."
+   ],
+   [
+    "La llista és completa?",
+    "No. Hi poden faltar mercats temporals o de temporada."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "only": "només ecològic"
+ },
+ "filters": {
+  "cov": "☂️ Cobert",
+  "wc": "♿ Accessible"
+ }
+}
