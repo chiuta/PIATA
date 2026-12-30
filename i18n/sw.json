@@ -1,0 +1,54 @@
+{
+ "tagline": "masoko ya chakula karibu nawe",
+ "singular": "Soko",
+ "fields": {
+  "opening_hours": "Saa za kazi",
+  "operator": "Mwendeshaji",
+  "covered": "Lenye paa",
+  "organic": "Mazao ya kilimo hai",
+  "phone": "Simu",
+  "website": "Tovuti",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu"
+ },
+ "reports": {
+  "ok": "✅ Wazi",
+  "closed": "🚪 Imefungwa",
+  "gone": "❌ Halipo tena"
+ },
+ "landing": {
+  "headline": "Soko liko wapi?",
+  "lead": "Masoko nchini Romania yaliyowekwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "🕒",
+    "Saa za kazi",
+    "Pale OpenStreetMap ina saa, angalia kama linapaswa kuwa wazi."
+   ],
+   [
+    "☂️",
+    "Vichujio",
+    "Soko lenye paa na ufikiaji wa kiti cha magurudumu."
+   ]
+  ],
+  "faq": [
+   [
+    "Kuna bei au wauzaji?",
+    "Hapana. Programu inaonyesha tu soko lilipo na yanayojulikana kulihusu."
+   ],
+   [
+    "Je, orodha ni kamili?",
+    "Hapana. Masoko ya muda au ya msimu yanaweza kukosekana."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "only": "kilimo hai tu"
+ },
+ "filters": {
+  "cov": "☂️ Lenye paa",
+  "wc": "♿ Inafikika"
+ }
+}
