@@ -1,0 +1,54 @@
+{
+ "tagline": "madmarkeder i nærheden",
+ "singular": "Marked",
+ "fields": {
+  "opening_hours": "Åbningstider",
+  "operator": "Operatør",
+  "covered": "Overdækket",
+  "organic": "Økologiske varer",
+  "phone": "Telefon",
+  "website": "Hjemmeside",
+  "wheelchair": "Kørestolsadgang"
+ },
+ "reports": {
+  "ok": "✅ Åbent",
+  "closed": "🚪 Lukket",
+  "gone": "❌ Findes ikke længere"
+ },
+ "landing": {
+  "headline": "Hvor er markedet?",
+  "lead": "Markeder i Rumænien registreret i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "🕒",
+    "Åbningstider",
+    "Hvor OpenStreetMap har åbningstider, kan du se, om der bør være åbent."
+   ],
+   [
+    "☂️",
+    "Filtre",
+    "Overdækket marked og kørestolsadgang."
+   ]
+  ],
+  "faq": [
+   [
+    "Vises priser eller sælgere?",
+    "Nej. Appen viser kun, hvor markedet er, og hvad man ved om det."
+   ],
+   [
+    "Er listen komplet?",
+    "Nej. Midlertidige eller sæsonbestemte markeder kan mangle."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "only": "kun økologisk"
+ },
+ "filters": {
+  "cov": "☂️ Overdækket",
+  "wc": "♿ Tilgængelig"
+ }
+}

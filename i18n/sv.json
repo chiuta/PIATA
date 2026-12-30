@@ -1,0 +1,54 @@
+{
+ "tagline": "matmarknader nära dig",
+ "singular": "Marknad",
+ "fields": {
+  "opening_hours": "Öppettider",
+  "operator": "Operatör",
+  "covered": "Under tak",
+  "organic": "Ekologiska varor",
+  "phone": "Telefon",
+  "website": "Webbplats",
+  "wheelchair": "Rullstolsanpassat"
+ },
+ "reports": {
+  "ok": "✅ Öppet",
+  "closed": "🚪 Stängt",
+  "gone": "❌ Finns inte längre"
+ },
+ "landing": {
+  "headline": "Var ligger marknaden?",
+  "lead": "Marknader i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "🕒",
+    "Öppettider",
+    "Där OpenStreetMap har tider ser du om det borde vara öppet."
+   ],
+   [
+    "☂️",
+    "Filter",
+    "Saluhall och rullstolstillgång."
+   ]
+  ],
+  "faq": [
+   [
+    "Finns priser eller försäljare?",
+    "Nej. Appen visar bara var marknaden ligger och vad man vet om den."
+   ],
+   [
+    "Är listan komplett?",
+    "Nej. Tillfälliga eller säsongsmarknader kan saknas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "only": "bara ekologiskt"
+ },
+ "filters": {
+  "cov": "☂️ Under tak",
+  "wc": "♿ Tillgänglig"
+ }
+}

@@ -7,7 +7,7 @@
   "color": "#a84300",
   "data": "https://chiuta.ro/vatra-date/piata/",
   "tag": "vatra-piata",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "fields": {
     "opening_hours": "Program",
     "operator": "Administrator",

@@ -1,0 +1,54 @@
+{
+ "tagline": "toiduturud sinu lähedal",
+ "singular": "Turg",
+ "fields": {
+  "opening_hours": "Lahtiolekuajad",
+  "operator": "Haldaja",
+  "covered": "Katusega",
+  "organic": "Mahetooted",
+  "phone": "Telefon",
+  "website": "Veebileht",
+  "wheelchair": "Ratastooliga ligipääs"
+ },
+ "reports": {
+  "ok": "✅ Avatud",
+  "closed": "🚪 Suletud",
+  "gone": "❌ Pole enam olemas"
+ },
+ "landing": {
+  "headline": "Kus on turg?",
+  "lead": "Rumeenia turud OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "🕒",
+    "Lahtiolekuajad",
+    "Kui OpenStreetMapis on ajad, näed, kas turg peaks olema avatud."
+   ],
+   [
+    "☂️",
+    "Filtrid",
+    "Turuhoone ja ratastooliga ligipääs."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas on hinnad või müüjad?",
+    "Ei. Rakendus näitab ainult, kus turg on ja mida selle kohta teada on."
+   ],
+   [
+    "Kas loend on täielik?",
+    "Ei. Ajutised või hooajalised turud võivad puududa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "only": "ainult mahe"
+ },
+ "filters": {
+  "cov": "☂️ Katusega",
+  "wc": "♿ Ligipääsetav"
+ }
+}

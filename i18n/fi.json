@@ -1,0 +1,54 @@
+{
+ "tagline": "ruokatorit lähelläsi",
+ "singular": "Tori",
+ "fields": {
+  "opening_hours": "Aukioloajat",
+  "operator": "Ylläpitäjä",
+  "covered": "Katettu",
+  "organic": "Luomutuotteet",
+  "phone": "Puhelin",
+  "website": "Verkkosivu",
+  "wheelchair": "Esteetön pyörätuolilla"
+ },
+ "reports": {
+  "ok": "✅ Auki",
+  "closed": "🚪 Suljettu",
+  "gone": "❌ Ei enää olemassa"
+ },
+ "landing": {
+  "headline": "Missä tori on?",
+  "lead": "Romanian torit OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "🕒",
+    "Aukioloajat",
+    "Jos OpenStreetMapissa on ajat, näet, pitäisikö torin olla auki."
+   ],
+   [
+    "☂️",
+    "Suodattimet",
+    "Kauppahalli ja esteettömyys."
+   ]
+  ],
+  "faq": [
+   [
+    "Näkyykö hintoja tai myyjiä?",
+    "Ei. Sovellus näyttää vain, missä tori on ja mitä siitä tiedetään."
+   ],
+   [
+    "Onko luettelo täydellinen?",
+    "Ei. Tilapäiset tai kausitorit voivat puuttua."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "only": "vain luomu"
+ },
+ "filters": {
+  "cov": "☂️ Katettu",
+  "wc": "♿ Esteetön"
+ }
+}

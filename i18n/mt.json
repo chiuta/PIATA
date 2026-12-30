@@ -1,0 +1,54 @@
+{
+ "tagline": "swieq tal-ikel qribek",
+ "singular": "Suq",
+ "fields": {
+  "opening_hours": "Ħinijiet",
+  "operator": "Operatur",
+  "covered": "Imsaqqaf",
+  "organic": "Prodotti organiċi",
+  "phone": "Telefon",
+  "website": "Sit web",
+  "wheelchair": "Aċċess bis-siġġu tar-roti"
+ },
+ "reports": {
+  "ok": "✅ Miftuħa",
+  "closed": "🚪 Magħluq",
+  "gone": "❌ M’għadux jeżisti"
+ },
+ "landing": {
+  "headline": "Fejn hu s-suq?",
+  "lead": "Swieq fir-Rumanija mmarkati f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "🕒",
+    "Ħinijiet",
+    "Fejn OpenStreetMap għandu ħinijiet, ara jekk suppost miftuħ."
+   ],
+   [
+    "☂️",
+    "Filtri",
+    "Suq magħluq b’saqaf u aċċess bis-siġġu tar-roti."
+   ]
+  ],
+  "faq": [
+   [
+    "Hemm prezzijiet jew bejjiegħa?",
+    "Le. L-app turi biss fejn hu s-suq u x’inhu magħruf dwaru."
+   ],
+   [
+    "Il-lista kompluta?",
+    "Le. Swieq temporanji jew staġonali jistgħu jkunu neqsin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "only": "organiku biss"
+ },
+ "filters": {
+  "cov": "☂️ Imsaqqaf",
+  "wc": "♿ Aċċessibbli"
+ }
+}

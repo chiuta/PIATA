@@ -1,0 +1,54 @@
+{
+ "tagline": "margaí bia in aice leat",
+ "singular": "Margadh",
+ "fields": {
+  "opening_hours": "Uaireanta",
+  "operator": "Oibreoir",
+  "covered": "Faoi dhíon",
+  "organic": "Táirgí orgánacha",
+  "phone": "Fón",
+  "website": "Suíomh gréasáin",
+  "wheelchair": "Rochtain do chathaoir rothaí"
+ },
+ "reports": {
+  "ok": "✅ Ar oscailt",
+  "closed": "🚪 Dúnta",
+  "gone": "❌ Níl sé ann níos mó"
+ },
+ "landing": {
+  "headline": "Cá bhfuil an margadh?",
+  "lead": "Margaí sa Rómáin ó OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "🕒",
+    "Uaireanta",
+    "Áit a bhfuil uaireanta ag OpenStreetMap, féach ar cheart dó a bheith ar oscailt."
+   ],
+   [
+    "☂️",
+    "Scagairí",
+    "Margadh faoi dhíon agus rochtain do chathaoir rothaí."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil praghsanna nó díoltóirí ann?",
+    "Níl. Ní thaispeánann an aip ach cá bhfuil an margadh agus a bhfuil ar eolas faoi."
+   ],
+   [
+    "An bhfuil an liosta iomlán?",
+    "Níl. D’fhéadfadh margaí sealadacha nó séasúracha a bheith ar iarraidh."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "only": "orgánach amháin"
+ },
+ "filters": {
+  "cov": "☂️ Faoi dhíon",
+  "wc": "♿ Inrochtana"
+ }
+}

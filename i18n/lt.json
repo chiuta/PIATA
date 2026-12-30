@@ -1,0 +1,54 @@
+{
+ "tagline": "maisto turgūs netoliese",
+ "singular": "Turgus",
+ "fields": {
+  "opening_hours": "Darbo laikas",
+  "operator": "Operatorius",
+  "covered": "Po stogu",
+  "organic": "Ekologiški produktai",
+  "phone": "Telefonas",
+  "website": "Svetainė",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui"
+ },
+ "reports": {
+  "ok": "✅ Atidaryta",
+  "closed": "🚪 Uždaryta",
+  "gone": "❌ Nebeveikia"
+ },
+ "landing": {
+  "headline": "Kur turgus?",
+  "lead": "Turgūs Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "🕒",
+    "Darbo laikas",
+    "Jei OpenStreetMap turi laiką, matysite, ar turgus turėtų būti atidarytas."
+   ],
+   [
+    "☂️",
+    "Filtrai",
+    "Dengtas turgus ir prieiga vežimėliui."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar rodomos kainos ar pardavėjai?",
+    "Ne. Programėlė rodo tik, kur turgus ir kas apie jį žinoma."
+   ],
+   [
+    "Ar sąrašas pilnas?",
+    "Ne. Laikinų ar sezoninių turgų gali trūkti."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "only": "tik ekologiška"
+ },
+ "filters": {
+  "cov": "☂️ Po stogu",
+  "wc": "♿ Pritaikyta"
+ }
+}

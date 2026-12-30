@@ -1,0 +1,54 @@
+{
+ "tagline": "pārtikas tirgi tavā tuvumā",
+ "singular": "Tirgus",
+ "fields": {
+  "opening_hours": "Darba laiks",
+  "operator": "Apsaimniekotājs",
+  "covered": "Zem jumta",
+  "organic": "Bioloģiski produkti",
+  "phone": "Tālrunis",
+  "website": "Tīmekļa vietne",
+  "wheelchair": "Pieejams ratiņkrēslā"
+ },
+ "reports": {
+  "ok": "✅ Atvērta",
+  "closed": "🚪 Slēgts",
+  "gone": "❌ Vairs nepastāv"
+ },
+ "landing": {
+  "headline": "Kur ir tirgus?",
+  "lead": "Tirgi Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "🕒",
+    "Darba laiks",
+    "Ja OpenStreetMap ir laiki, redzi, vai tirgum vajadzētu būt atvērtam."
+   ],
+   [
+    "☂️",
+    "Filtri",
+    "Segtais tirgus un piekļuve ratiņkrēslā."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai redzamas cenas vai pārdevēji?",
+    "Nē. Lietotne rāda tikai, kur tirgus ir un kas par to zināms."
+   ],
+   [
+    "Vai saraksts ir pilnīgs?",
+    "Nē. Pagaidu vai sezonas tirgi var trūkt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "only": "tikai bioloģiski"
+ },
+ "filters": {
+  "cov": "☂️ Zem jumta",
+  "wc": "♿ Pieejams"
+ }
+}

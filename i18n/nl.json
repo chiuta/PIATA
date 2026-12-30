@@ -1,0 +1,54 @@
+{
+ "tagline": "markten in de buurt",
+ "singular": "Markt",
+ "fields": {
+  "opening_hours": "Openingstijden",
+  "operator": "Exploitant",
+  "covered": "Overdekt",
+  "organic": "Biologische producten",
+  "phone": "Telefoon",
+  "website": "Website",
+  "wheelchair": "Rolstoeltoegang"
+ },
+ "reports": {
+  "ok": "✅ Open",
+  "closed": "🚪 Gesloten",
+  "gone": "❌ Bestaat niet meer"
+ },
+ "landing": {
+  "headline": "Waar is de markt?",
+  "lead": "Markten in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "🕒",
+    "Openingstijden",
+    "Waar OpenStreetMap tijden heeft, zie je of de markt open zou moeten zijn."
+   ],
+   [
+    "☂️",
+    "Filters",
+    "Overdekte markt en rolstoeltoegang."
+   ]
+  ],
+  "faq": [
+   [
+    "Zijn er prijzen of verkopers te zien?",
+    "Nee. De app toont alleen waar de markt is en wat erover bekend is."
+   ],
+   [
+    "Is de lijst compleet?",
+    "Nee. Tijdelijke of seizoensmarkten kunnen ontbreken."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "only": "alleen biologisch"
+ },
+ "filters": {
+  "cov": "☂️ Overdekt",
+  "wc": "♿ Toegankelijk"
+ }
+}

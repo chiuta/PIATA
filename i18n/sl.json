@@ -1,0 +1,54 @@
+{
+ "tagline": "tržnice v bližini",
+ "singular": "Tržnica",
+ "fields": {
+  "opening_hours": "Delovni čas",
+  "operator": "Upravljavec",
+  "covered": "Pokrito",
+  "organic": "Ekološki pridelki",
+  "phone": "Telefon",
+  "website": "Spletna stran",
+  "wheelchair": "Dostop z vozičkom"
+ },
+ "reports": {
+  "ok": "✅ Odprto",
+  "closed": "🚪 Zaprto",
+  "gone": "❌ Ne obstaja več"
+ },
+ "landing": {
+  "headline": "Kje je tržnica?",
+  "lead": "Tržnice v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "🕒",
+    "Delovni čas",
+    "Kjer ima OpenStreetMap urnik, vidite, ali bi morala biti odprta."
+   ],
+   [
+    "☂️",
+    "Filtri",
+    "Pokrita tržnica in dostop z vozičkom."
+   ]
+  ],
+  "faq": [
+   [
+    "So prikazane cene ali prodajalci?",
+    "Ne. Aplikacija kaže le, kje je tržnica in kaj je o njej znano."
+   ],
+   [
+    "Je seznam popoln?",
+    "Ne. Začasne ali sezonske tržnice lahko manjkajo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "only": "samo ekološko"
+ },
+ "filters": {
+  "cov": "☂️ Pokrito",
+  "wc": "♿ Dostopno"
+ }
+}
