@@ -1,0 +1,54 @@
+{
+ "tagline": "chợ thực phẩm gần bạn",
+ "singular": "Chợ",
+ "fields": {
+  "opening_hours": "Giờ mở cửa",
+  "operator": "Đơn vị vận hành",
+  "covered": "Có mái che",
+  "organic": "Nông sản hữu cơ",
+  "phone": "Điện thoại",
+  "website": "Trang web",
+  "wheelchair": "Lối cho xe lăn"
+ },
+ "reports": {
+  "ok": "✅ Đang mở",
+  "closed": "🚪 Đã đóng",
+  "gone": "❌ Không còn ở đó"
+ },
+ "landing": {
+  "headline": "Chợ ở đâu?",
+  "lead": "Các chợ ở Romania được gắn thẻ trên OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "🕒",
+    "Giờ mở cửa",
+    "Nơi OpenStreetMap có giờ mở cửa, hãy xem chợ có đang họp không."
+   ],
+   [
+    "☂️",
+    "Bộ lọc",
+    "Chợ có mái và lối cho xe lăn."
+   ]
+  ],
+  "faq": [
+   [
+    "Có giá hay người bán không?",
+    "Không. Ứng dụng chỉ cho biết chợ ở đâu và những gì đã biết về chợ."
+   ],
+   [
+    "Danh sách có đầy đủ không?",
+    "Không. Chợ tạm hoặc chợ theo mùa có thể bị thiếu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "only": "chỉ hữu cơ"
+ },
+ "filters": {
+  "cov": "☂️ Có mái che",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}
