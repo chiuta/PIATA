@@ -1,0 +1,54 @@
+{
+ "tagline": "bazarên xwarinê yên nêzîkî te",
+ "singular": "Bazar",
+ "fields": {
+  "opening_hours": "Demjimêr",
+  "operator": "Operator",
+  "covered": "Serî girtî",
+  "organic": "Berhemên organîk",
+  "phone": "Telefon",
+  "website": "Malper",
+  "wheelchair": "Gihîştina bi kursiya bi teker"
+ },
+ "reports": {
+  "ok": "✅ Vekirî",
+  "closed": "🚪 Girtî",
+  "gone": "❌ Êdî li wir tune"
+ },
+ "landing": {
+  "headline": "Bazar li ku ye?",
+  "lead": "Bazarên Romanyayê yên di OpenStreetMap de hatine nîşankirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "🕒",
+    "Demjimêr",
+    "Li cihên ku OpenStreetMap demjimêran dizane, bibîne ka divê vekirî be."
+   ],
+   [
+    "☂️",
+    "Parzûn",
+    "Bazara serîgirtî û gihîştina bi kursiya bi teker."
+   ]
+  ],
+  "faq": [
+   [
+    "Biha an firoşkar hene?",
+    "Na. Sepan tenê nîşan dide ka bazar li ku ye û çi li ser tê zanîn."
+   ],
+   [
+    "Lîste temam e?",
+    "Na. Dibe ku bazarên demkî an demsalî kêm bin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "only": "tenê organîk"
+ },
+ "filters": {
+  "cov": "☂️ Serî girtî",
+  "wc": "♿ Gihîştbar"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "marchnadoedd bwyd yn eich ymyl",
+ "singular": "Marchnad",
+ "fields": {
+  "opening_hours": "Oriau",
+  "operator": "Gweithredwr",
+  "covered": "Dan do",
+  "organic": "Cynnyrch organig",
+  "phone": "Ffôn",
+  "website": "Gwefan",
+  "wheelchair": "Mynediad i gadair olwyn"
+ },
+ "reports": {
+  "ok": "✅ Ar agor",
+  "closed": "🚪 Ar gau",
+  "gone": "❌ Ddim yno bellach"
+ },
+ "landing": {
+  "headline": "Ble mae'r farchnad?",
+  "lead": "Marchnadoedd yn Rwmania a dagiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "🕒",
+    "Oriau",
+    "Lle mae gan OpenStreetMap oriau, gwelwch a ddylai fod ar agor."
+   ],
+   [
+    "☂️",
+    "Hidlyddion",
+    "Marchnad dan do a mynediad i gadair olwyn."
+   ]
+  ],
+  "faq": [
+   [
+    "Oes prisiau neu werthwyr?",
+    "Nac oes. Dim ond ble mae'r farchnad a'r hyn sy'n hysbys amdani mae'r ap yn ei ddangos."
+   ],
+   [
+    "Ydy'r rhestr yn gyflawn?",
+    "Nac ydy. Gall marchnadoedd dros dro neu dymhorol fod ar goll."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "only": "organig yn unig"
+ },
+ "filters": {
+  "cov": "☂️ Dan do",
+  "wc": "♿ Hygyrch"
+ }
+}

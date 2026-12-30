@@ -1,0 +1,54 @@
+{
+ "tagline": "matarmarkaðir nálægt þér",
+ "singular": "Markaður",
+ "fields": {
+  "opening_hours": "Opnunartími",
+  "operator": "Rekstraraðili",
+  "covered": "Yfirbyggt",
+  "organic": "Lífrænar afurðir",
+  "phone": "Sími",
+  "website": "Vefsíða",
+  "wheelchair": "Hjólastólaaðgengi"
+ },
+ "reports": {
+  "ok": "✅ Opið",
+  "closed": "🚪 Lokað",
+  "gone": "❌ Ekki lengur þarna"
+ },
+ "landing": {
+  "headline": "Hvar er markaðurinn?",
+  "lead": "Markaðir í Rúmeníu sem merktir eru í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "🕒",
+    "Opnunartími",
+    "Þar sem OpenStreetMap hefur opnunartíma sérðu hvort ætti að vera opið."
+   ],
+   [
+    "☂️",
+    "Síur",
+    "Yfirbyggður markaður og hjólastólaaðgengi."
+   ]
+  ],
+  "faq": [
+   [
+    "Eru verð eða söluaðilar sýndir?",
+    "Nei. Appið sýnir aðeins hvar markaðurinn er og hvað er vitað um hann."
+   ],
+   [
+    "Er listinn tæmandi?",
+    "Nei. Tímabundna eða árstíðabundna markaði getur vantað."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "only": "aðeins lífrænt"
+ },
+ "filters": {
+  "cov": "☂️ Yfirbyggt",
+  "wc": "♿ Aðgengilegt"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "mercados de alimentos preto de ti",
+ "singular": "Mercado",
+ "fields": {
+  "opening_hours": "Horario",
+  "operator": "Operador",
+  "covered": "Cuberto",
+  "organic": "Produtos ecolóxicos",
+  "phone": "Teléfono",
+  "website": "Sitio web",
+  "wheelchair": "Acceso en cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ Aberta",
+  "closed": "🚪 Pechado",
+  "gone": "❌ Xa non existe"
+ },
+ "landing": {
+  "headline": "Onde está o mercado?",
+  "lead": "Mercados de Romanía etiquetados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "🕒",
+    "Horario",
+    "Onde OpenStreetMap ten o horario, mira se debería estar aberto."
+   ],
+   [
+    "☂️",
+    "Filtros",
+    "Mercado cuberto e acceso en cadeira de rodas."
+   ]
+  ],
+  "faq": [
+   [
+    "Hai prezos ou vendedores?",
+    "Non. A aplicación só amosa onde está o mercado e o que se sabe del."
+   ],
+   [
+    "Está completa a lista?",
+    "Non. Poden faltar mercados temporais ou de tempada."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "only": "só ecolóxicos"
+ },
+ "filters": {
+  "cov": "☂️ Cuberto",
+  "wc": "♿ Accesible"
+ }
+}

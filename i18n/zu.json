@@ -1,0 +1,54 @@
+{
+ "tagline": "izimakethe zokudla eduze nawe",
+ "singular": "Imakethe",
+ "fields": {
+  "opening_hours": "Amahora",
+  "operator": "Umsebenzisi ophethe",
+  "covered": "Lifulelwe",
+  "organic": "Umkhiqizo wemvelo (organic)",
+  "phone": "Ucingo",
+  "website": "Iwebhusayithi",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile"
+ },
+ "reports": {
+  "ok": "✅ Kuvuliwe",
+  "closed": "🚪 Kuvaliwe",
+  "gone": "❌ Ayisekho lapho"
+ },
+ "landing": {
+  "headline": "Ikuphi imakethe?",
+  "lead": "Izimakethe zaseRomania ezimakwe ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "🕒",
+    "Amahora",
+    "Lapho i-OpenStreetMap inamahora, bona ukuthi kufanele yini ibe ivuliwe."
+   ],
+   [
+    "☂️",
+    "Izihlungi",
+    "Imakethe efulelwe nokufinyeleleka ngesihlalo sabakhubazekile."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe akhona amanani noma abathengisi?",
+    "Cha. I-app ibonisa kuphela ukuthi imakethe ikuphi nalokho okwaziwayo ngayo."
+   ],
+   [
+    "Ingabe uhlu luphelele?",
+    "Cha. Izimakethe zesikhashana noma zezinkathi ezithile kungenzeka zingabikho."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "only": "i-organic kuphela"
+ },
+ "filters": {
+  "cov": "☂️ Lifulelwe",
+  "wc": "♿ Iyafinyeleleka"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "tagline": "yaqiningizdagi oziq-ovqat bozorlari",
+ "singular": "Bozor",
+ "fields": {
+  "opening_hours": "Ish vaqti",
+  "operator": "Operator",
+  "covered": "Soyabonli",
+  "organic": "Organik mahsulotlar",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "wheelchair": "Nogironlar aravachasida kirish"
+ },
+ "reports": {
+  "ok": "✅ Ochiq",
+  "closed": "🚪 Yopiq",
+  "gone": "❌ Endi yoʻq"
+ },
+ "landing": {
+  "headline": "Bozor qayerda?",
+  "lead": "Ruminiyadagi OpenStreetMapʼda belgilangan bozorlar va odamlar xabarlari.",
+  "cards": [
+   [
+    "🕒",
+    "Ish vaqti",
+    "OpenStreetMapʼda ish vaqti boʻlsa, bozor ochiq boʻlishi kerakligini koʻring."
+   ],
+   [
+    "☂️",
+    "Filtrlar",
+    "Yopiq (usti berk) bozor va aravachada kirish."
+   ]
+  ],
+  "faq": [
+   [
+    "Narxlar yoki sotuvchilar koʻrsatiladimi?",
+    "Yoʻq. Ilova faqat bozor qayerdaligini va u haqida maʼlum narsalarni koʻrsatadi."
+   ],
+   [
+    "Roʻyxat toʻliqmi?",
+    "Yoʻq. Vaqtinchalik yoki mavsumiy bozorlar tushib qolgan boʻlishi mumkin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "only": "faqat organik"
+ },
+ "filters": {
+  "cov": "☂️ Soyabonli",
+  "wc": "♿ Qulay kirish"
+ }
+}

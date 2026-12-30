@@ -1,0 +1,54 @@
+{
+ "tagline": "inguruko elikagai-azokak",
+ "singular": "Azoka",
+ "fields": {
+  "opening_hours": "Ordutegia",
+  "operator": "Operadorea",
+  "covered": "Estalia",
+  "organic": "Produktu ekologikoak",
+  "phone": "Telefonoa",
+  "website": "Webgunea",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea"
+ },
+ "reports": {
+  "ok": "✅ Irekita",
+  "closed": "🚪 Itxita",
+  "gone": "❌ Jada ez dago"
+ },
+ "landing": {
+  "headline": "Non dago azoka?",
+  "lead": "Errumaniako azokak, OpenStreetMap-en etiketatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "🕒",
+    "Ordutegia",
+    "OpenStreetMap-ek ordutegia duenean, ikusi irekita egon beharko lukeen."
+   ],
+   [
+    "☂️",
+    "Iragazkiak",
+    "Azoka estalia eta gurpil-aulkiarentzako sarbidea."
+   ]
+  ],
+  "faq": [
+   [
+    "Ba al dago preziorik edo saltzailerik?",
+    "Ez. Aplikazioak azoka non dagoen eta hari buruz zer dakigun baino ez du erakusten."
+   ],
+   [
+    "Zerrenda osoa da?",
+    "Ez. Baliteke behin-behineko edo sasoiko azokak falta izatea."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "only": "ekologikoak bakarrik"
+ },
+ "filters": {
+  "cov": "☂️ Estalia",
+  "wc": "♿ Irisgarria"
+ }
+}

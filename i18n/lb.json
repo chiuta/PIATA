@@ -1,0 +1,54 @@
+{
+ "tagline": "Liewensmëttelmäert an Ärer Géigend",
+ "singular": "Maart",
+ "fields": {
+  "opening_hours": "Ëffnungszäiten",
+  "operator": "Bedreiwer",
+  "covered": "Iwwerdaacht",
+  "organic": "Bio-Produiten",
+  "phone": "Telefon",
+  "website": "Website",
+  "wheelchair": "Zougang mam Rollstull"
+ },
+ "reports": {
+  "ok": "✅ Op",
+  "closed": "🚪 Zou",
+  "gone": "❌ Net méi do"
+ },
+ "landing": {
+  "headline": "Wou ass de Maart?",
+  "lead": "Mäert a Rumänien, déi an OpenStreetMap agedroe sinn, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "🕒",
+    "Ëffnungszäiten",
+    "Wou OpenStreetMap Ëffnungszäiten huet, kuckt, ob e misst op sinn."
+   ],
+   [
+    "☂️",
+    "Filteren",
+    "Iwwerdaachte Maart an Zougang mam Rollstull."
+   ]
+  ],
+  "faq": [
+   [
+    "Gëtt et Präisser oder Verkeefer?",
+    "Nee. D'App weist nëmmen, wou de Maart ass a wat doriwwer bekannt ass."
+   ],
+   [
+    "Ass d'Lëscht komplett?",
+    "Nee. Temporär oder saisonal Mäert kënne feelen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "only": "nëmme Bio"
+ },
+ "filters": {
+  "cov": "☂️ Iwwerdaacht",
+  "wc": "♿ Zougänglech"
+ }
+}

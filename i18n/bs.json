@@ -1,0 +1,54 @@
+{
+ "tagline": "pijace u vašoj blizini",
+ "singular": "Pijaca",
+ "fields": {
+  "opening_hours": "Radno vrijeme",
+  "operator": "Operator",
+  "covered": "Natkriveno",
+  "organic": "Organski proizvodi",
+  "phone": "Telefon",
+  "website": "Web stranica",
+  "wheelchair": "Pristup za invalidska kolica"
+ },
+ "reports": {
+  "ok": "✅ Otvoreno",
+  "closed": "🚪 Zatvoreno",
+  "gone": "❌ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Gdje je pijaca?",
+  "lead": "Pijace u Rumuniji označene u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "🕒",
+    "Radno vrijeme",
+    "Gdje OpenStreetMap ima radno vrijeme, vidite da li bi trebala biti otvorena."
+   ],
+   [
+    "☂️",
+    "Filteri",
+    "Natkrivena pijaca i pristup za invalidska kolica."
+   ]
+  ],
+  "faq": [
+   [
+    "Ima li cijena ili prodavača?",
+    "Ne. Aplikacija samo pokazuje gdje je pijaca i šta se o njoj zna."
+   ],
+   [
+    "Da li je spisak potpun?",
+    "Ne. Privremene ili sezonske pijace mogu nedostajati."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "only": "samo organsko"
+ },
+ "filters": {
+  "cov": "☂️ Natkriveno",
+  "wc": "♿ Pristupačno"
+ }
+}

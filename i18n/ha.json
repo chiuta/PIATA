@@ -1,0 +1,54 @@
+{
+ "tagline": "kasuwannin abinci kusa da kai",
+ "singular": "Kasuwa",
+ "fields": {
+  "opening_hours": "Lokutan aiki",
+  "operator": "Mai gudanarwa",
+  "covered": "Mai rufi",
+  "organic": "Amfanin gona ba tare da sinadarai ba",
+  "phone": "Waya",
+  "website": "Shafin yanar gizo",
+  "wheelchair": "Shigar keken guragu"
+ },
+ "reports": {
+  "ok": "✅ A buɗe",
+  "closed": "🚪 A rufe",
+  "gone": "❌ Ba ta nan kuma"
+ },
+ "landing": {
+  "headline": "Ina kasuwar take?",
+  "lead": "Kasuwanni a Romania da aka yi wa alama a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "🕒",
+    "Lokutan aiki",
+    "Inda OpenStreetMap yake da lokutan aiki, duba ko ya kamata a buɗe take."
+   ],
+   [
+    "☂️",
+    "Matata",
+    "Kasuwa mai rufi da shigar keken guragu."
+   ]
+  ],
+  "faq": [
+   [
+    "Akwai farashi ko 'yan kasuwa?",
+    "A'a. Manhajar tana nuna inda kasuwar take da abin da aka sani game da ita ne kawai."
+   ],
+   [
+    "Shin jerin ya cika?",
+    "A'a. Kasuwannin wucin gadi ko na lokaci-lokaci na iya rashi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "only": "amfanin gona marar sinadarai kawai"
+ },
+ "filters": {
+  "cov": "☂️ Mai rufi",
+  "wc": "♿ Ana iya shiga"
+ }
+}

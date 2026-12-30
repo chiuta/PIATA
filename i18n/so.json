@@ -1,0 +1,54 @@
+{
+ "tagline": "suuqyada cuntada ee kuu dhow",
+ "singular": "Suuq",
+ "fields": {
+  "opening_hours": "Saacadaha",
+  "operator": "Hawlwadeenka",
+  "covered": "Wuu daboolan yahay",
+  "organic": "Wax-soo-saar dabiici ah (organic)",
+  "phone": "Telefoon",
+  "website": "Mareeg",
+  "wheelchair": "Gelitaanka kursiga curyaanka"
+ },
+ "reports": {
+  "ok": "✅ Wuu furan yahay",
+  "closed": "🚪 Wuu xiran yahay",
+  "gone": "❌ Hadda halkaas ma yaal"
+ },
+ "landing": {
+  "headline": "Xaggee yahay suuqu?",
+  "lead": "Suuqyada Romania ee ku calaamadsan OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "🕒",
+    "Saacadaha",
+    "Meesha OpenStreetMap saacado hayso, eeg inuu furnaan lahaa."
+   ],
+   [
+    "☂️",
+    "Shaandhooyin",
+    "Suuq daboolan iyo gelitaanka kursiga curyaanka."
+   ]
+  ],
+  "faq": [
+   [
+    "Qiimayaal ama iibiyayaal ma jiraan?",
+    "Maya. App-ku wuxuu muujiyaa kaliya meesha suuqu yaal iyo waxa laga og yahay."
+   ],
+   [
+    "Liisku ma dhammaystiran yahay?",
+    "Maya. Suuqyada ku meel gaarka ah ama xilliyeedka ah way ka maqnaan karaan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "only": "organic oo kaliya"
+ },
+ "filters": {
+  "cov": "☂️ Daboolan",
+  "wc": "♿ Waa la geli karaa"
+ }
+}

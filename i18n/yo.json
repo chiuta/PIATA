@@ -1,0 +1,54 @@
+{
+ "tagline": "àwọn ọjà oúnjẹ nítòsí rẹ",
+ "singular": "Ọjà",
+ "fields": {
+  "opening_hours": "Àwọn wákàtí",
+  "operator": "Olùṣàkóso",
+  "covered": "Ó ní òrùlé",
+  "organic": "Irè oko organic",
+  "phone": "Fóònù",
+  "website": "Ojúlé wẹ́ẹ̀bù",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ"
+ },
+ "reports": {
+  "ok": "✅ Ó ṣí",
+  "closed": "🚪 Ó ti pa",
+  "gone": "❌ Kò sí níbẹ̀ mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni ọjà wà?",
+  "lead": "Àwọn ọjà ní Romania tí a sàmì sí nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "🕒",
+    "Àwọn wákàtí",
+    "Níbi tí OpenStreetMap bá ní wákàtí, wò ó bóyá ó yẹ kí ó ṣí."
+   ],
+   [
+    "☂️",
+    "Àwọn asẹ́",
+    "Ọjà tó ní òrùlé àti ìwọlé fún kẹ̀kẹ́ arọ."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé iye owó tàbí àwọn olùtajà wà?",
+    "Rárá. Áàpù náà ń fi ibi tí ọjà wà àti ohun tí a mọ̀ nípa rẹ̀ hàn nìkan."
+   ],
+   [
+    "Ṣé àkójọ náà pé?",
+    "Rárá. Àwọn ọjà onígbà díẹ̀ tàbí ti àsìkò lè máà sí níbẹ̀."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "only": "organic nìkan"
+ },
+ "filters": {
+  "cov": "☂️ Ó ní òrùlé",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}

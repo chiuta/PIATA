@@ -1,0 +1,54 @@
+{
+ "tagline": "yaxınlığınızdakı ərzaq bazarları",
+ "singular": "Bazar",
+ "fields": {
+  "opening_hours": "İş saatları",
+  "operator": "Operator",
+  "covered": "Üstü örtülü",
+  "organic": "Üzvi məhsullar",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "wheelchair": "Əlil arabası ilə giriş"
+ },
+ "reports": {
+  "ok": "✅ Açıqdır",
+  "closed": "🚪 Bağlıdır",
+  "gone": "❌ Artıq orada deyil"
+ },
+ "landing": {
+  "headline": "Bazar haradadır?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edilmiş bazarlar və insanların bildirişləri.",
+  "cards": [
+   [
+    "🕒",
+    "İş saatları",
+    "OpenStreetMap-də iş saatları olan yerlərdə bazarın açıq olmalı olub-olmadığına baxın."
+   ],
+   [
+    "☂️",
+    "Filtrlər",
+    "Üstü örtülü bazar və əlil arabası ilə giriş."
+   ]
+  ],
+  "faq": [
+   [
+    "Qiymətlər və ya satıcılar varmı?",
+    "Xeyr. Tətbiq yalnız bazarın harada olduğunu və onun haqqında nə məlum olduğunu göstərir."
+   ],
+   [
+    "Siyahı tamdırmı?",
+    "Xeyr. Müvəqqəti və ya mövsümi bazarlar çatışmaya bilər."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "only": "yalnız üzvi"
+ },
+ "filters": {
+  "cov": "☂️ Üstü örtülü",
+  "wc": "♿ Əlçatan"
+ }
+}
