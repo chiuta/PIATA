@@ -1,0 +1,54 @@
+{
+ "tagline": "pasar makanan di dekat Anda",
+ "singular": "Pasar",
+ "fields": {
+  "opening_hours": "Jam buka",
+  "operator": "Operator",
+  "covered": "Beratap",
+  "organic": "Produk organik",
+  "phone": "Telepon",
+  "website": "Situs web",
+  "wheelchair": "Akses kursi roda"
+ },
+ "reports": {
+  "ok": "✅ Buka",
+  "closed": "🚪 Tutup",
+  "gone": "❌ Sudah tidak ada"
+ },
+ "landing": {
+  "headline": "Di mana pasarnya?",
+  "lead": "Pasar di Rumania yang ditandai di OpenStreetMap, plus laporan warga.",
+  "cards": [
+   [
+    "🕒",
+    "Jam buka",
+    "Bila OpenStreetMap memuat jam buka, lihat apakah seharusnya buka."
+   ],
+   [
+    "☂️",
+    "Filter",
+    "Pasar beratap dan akses kursi roda."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah ada harga atau daftar pedagang?",
+    "Tidak. Aplikasi hanya menunjukkan letak pasar dan apa yang diketahui tentangnya."
+   ],
+   [
+    "Apakah daftarnya lengkap?",
+    "Tidak. Pasar sementara atau musiman bisa tidak ada."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "only": "hanya organik"
+ },
+ "filters": {
+  "cov": "☂️ Beratap",
+  "wc": "♿ Dapat diakses"
+ }
+}
