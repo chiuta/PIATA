@@ -1,0 +1,54 @@
+{
+ "tagline": "mga pamilihang malapit sa iyo",
+ "singular": "Pamilihan",
+ "fields": {
+  "opening_hours": "Oras",
+  "operator": "Operator",
+  "covered": "May bubong",
+  "organic": "Organikong ani",
+  "phone": "Telepono",
+  "website": "Website",
+  "wheelchair": "Access sa wheelchair"
+ },
+ "reports": {
+  "ok": "✅ Bukas",
+  "closed": "🚪 Sarado",
+  "gone": "❌ Wala na roon"
+ },
+ "landing": {
+  "headline": "Nasaan ang pamilihan?",
+  "lead": "Mga pamilihan sa Romania na naka-tag sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "🕒",
+    "Oras",
+    "Kung may oras sa OpenStreetMap, tingnan kung dapat bukas ito."
+   ],
+   [
+    "☂️",
+    "Mga filter",
+    "May bubong na pamilihan at access sa wheelchair."
+   ]
+  ],
+  "faq": [
+   [
+    "May mga presyo o tindero ba?",
+    "Hindi. Ipinapakita lang ng app kung nasaan ang pamilihan at kung ano ang alam tungkol dito."
+   ],
+   [
+    "Kumpleto ba ang listahan?",
+    "Hindi. Maaaring wala ang mga pansamantala o pana-panahong pamilihan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "only": "organiko lang"
+ },
+ "filters": {
+  "cov": "☂️ May bubong",
+  "wc": "♿ Accessible"
+ }
+}

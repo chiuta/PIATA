@@ -1,0 +1,54 @@
+{
+ "tagline": "matmarkeder nær deg",
+ "singular": "Marked",
+ "fields": {
+  "opening_hours": "Åpningstider",
+  "operator": "Operatør",
+  "covered": "Under tak",
+  "organic": "Økologiske varer",
+  "phone": "Telefon",
+  "website": "Nettsted",
+  "wheelchair": "Rullestoltilgang"
+ },
+ "reports": {
+  "ok": "✅ Åpent",
+  "closed": "🚪 Stengt",
+  "gone": "❌ Ikke der lenger"
+ },
+ "landing": {
+  "headline": "Hvor er markedet?",
+  "lead": "Markeder i Romania merket i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "🕒",
+    "Åpningstider",
+    "Der OpenStreetMap har åpningstider, kan du se om det skal være åpent."
+   ],
+   [
+    "☂️",
+    "Filtre",
+    "Innendørs marked og rullestoltilgang."
+   ]
+  ],
+  "faq": [
+   [
+    "Finnes det priser eller selgere?",
+    "Nei. Appen viser bare hvor markedet er og hva man vet om det."
+   ],
+   [
+    "Er listen komplett?",
+    "Nei. Midlertidige markeder eller sesongmarkeder kan mangle."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "only": "bare økologisk"
+ },
+ "filters": {
+  "cov": "☂️ Under tak",
+  "wc": "♿ Tilgjengelig"
+ }
+}
